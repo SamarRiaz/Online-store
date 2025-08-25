@@ -1,0 +1,53 @@
+
+{% extends "base.html" %}
+
+{% block title %}Orders - Online Store{% endblock %}
+
+{% block content %}
+<h1 class="mb-4">All Orders</h1>
+
+{% if orders %}
+<div class="table-responsive">
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Order ID</th>
+                <th>Customer</th>
+                <th>Email</th>
+                <th>Total</th>
+                <th>Date</th>
+                <th>Status</th>
+                <th>Items</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for order in orders %}
+            <tr>
+                <td><strong>{{ order.id }}</strong></td>
+                <td>{{ order.customer_info.first_name }} {{ order.customer_info.last_name }}</td>
+                <td>{{ order.customer_info.email }}</td>
+                <td>${{ "%.2f"|format(order.total) }}</td>
+                <td>{{ order.date[:19].replace('T', ' ') }}</td>
+                <td><span class="badge bg-success">{{ order.status.title() }}</span></td>
+                <td>
+                    {% for product_id, item in order.items.items() %}
+                    <small>{{ item.title }} ({{ item.quantity }}x)</small>
+                    {% if not loop.last %}<br>{% endif %}
+                    {% endfor %}
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% else %}
+<div class="text-center">
+    <div class="my-5">
+        <i class="fas fa-receipt fa-3x text-muted mb-3"></i>
+        <h3>No orders yet</h3>
+        <p class="text-muted">Orders will appear here once customers start purchasing.</p>
+        <a href="{{ url_for('products') }}" class="btn btn-primary">View Products</a>
+    </div>
+</div>
+{% endif %}
+{% endblock %}

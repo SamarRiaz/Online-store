@@ -1,0 +1,523 @@
+
+[
+    {
+        "id": 1,
+        "name": "Wireless Headphones",
+        "description": "High-quality wireless headphones with noise cancellation and 20-hour battery life.",
+        "price": 99.99,
+        "image_url": "",
+        "featured": true
+    },
+    {
+        "id": 2,
+        "name": "Smart Watch",
+        "description": "Feature-rich smartwatch with fitness tracking, GPS, and heart rate monitor.",
+        "price": 199.99,
+        "image_url": "",
+        "featured": true
+    },
+    {
+        "id": 3,
+        "name": "Bluetooth Speaker",
+        "description": "Portable Bluetooth speaker with excellent sound quality and waterproof design.",
+        "price": 59.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 4,
+        "name": "USB-C Hub",
+        "description": "Multi-port USB-C hub with HDMI, USB 3.0, and SD card reader for laptops.",
+        "price": 49.99,
+        "image_url": "",
+        "featured": true
+    },
+    {
+        "id": 5,
+        "name": "Wireless Mouse",
+        "description": "Precision wireless mouse with ergonomic design and long battery life.",
+        "price": 39.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 6,
+        "name": "Laptop Stand",
+        "description": "Adjustable aluminum laptop stand for better ergonomics and cooling.",
+        "price": 79.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 7,
+        "name": "Mechanical Keyboard",
+        "description": "RGB backlit mechanical keyboard with tactile switches and programmable keys.",
+        "price": 129.99,
+        "image_url": "",
+        "featured": true
+    },
+    {
+        "id": 8,
+        "name": "Webcam HD",
+        "description": "1080p HD webcam with auto-focus and built-in microphone for video calls.",
+        "price": 89.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 9,
+        "name": "Portable Charger",
+        "description": "20000mAh portable power bank with fast charging and multiple USB ports.",
+        "price": 49.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 10,
+        "name": "Phone Case",
+        "description": "Durable phone case with drop protection and wireless charging compatibility.",
+        "price": 24.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 11,
+        "name": "Gaming Mouse",
+        "description": "High-precision gaming mouse with customizable DPI and RGB lighting.",
+        "price": 69.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 12,
+        "name": "Monitor Stand",
+        "description": "Adjustable monitor stand with storage drawer and cable management.",
+        "price": 59.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 13,
+        "name": "Desk Lamp",
+        "description": "LED desk lamp with adjustable brightness and color temperature control.",
+        "price": 45.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 14,
+        "name": "Cable Organizer",
+        "description": "Magnetic cable organizer set for desk and workspace management.",
+        "price": 19.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 15,
+        "name": "Wireless Earbuds",
+        "description": "True wireless earbuds with active noise cancellation and charging case.",
+        "price": 149.99,
+        "image_url": "",
+        "featured": true
+    },
+    {
+        "id": 16,
+        "name": "Tablet Stand",
+        "description": "Foldable tablet stand compatible with all tablet sizes and angles.",
+        "price": 29.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 17,
+        "name": "USB Flash Drive",
+        "description": "64GB USB 3.0 flash drive with keychain design and fast transfer speeds.",
+        "price": 15.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 18,
+        "name": "Bluetooth Adapter",
+        "description": "USB Bluetooth 5.0 adapter for wireless connectivity on any device.",
+        "price": 12.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 19,
+        "name": "Screen Cleaner Kit",
+        "description": "Professional screen cleaning kit for monitors, laptops, and phones.",
+        "price": 16.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 20,
+        "name": "Wireless Charger",
+        "description": "Fast wireless charging pad compatible with Qi-enabled devices.",
+        "price": 34.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 21,
+        "name": "Laptop Bag",
+        "description": "Waterproof laptop bag with padded compartments and shoulder strap.",
+        "price": 54.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 22,
+        "name": "Gaming Headset",
+        "description": "Surround sound gaming headset with noise-canceling microphone.",
+        "price": 89.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 23,
+        "name": "Car Mount",
+        "description": "Magnetic car phone mount with 360-degree rotation and secure grip.",
+        "price": 22.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 24,
+        "name": "Smart Plug",
+        "description": "WiFi smart plug with voice control and scheduling via smartphone app.",
+        "price": 18.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 25,
+        "name": "Security Camera",
+        "description": "WiFi security camera with night vision and motion detection alerts.",
+        "price": 79.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 26,
+        "name": "Fitness Tracker",
+        "description": "Water-resistant fitness tracker with heart rate monitoring and sleep tracking.",
+        "price": 69.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 27,
+        "name": "Bluetooth Keyboard",
+        "description": "Compact Bluetooth keyboard with long battery life and silent keys.",
+        "price": 49.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 28,
+        "name": "Streaming Device",
+        "description": "4K streaming device with voice remote and access to all major apps.",
+        "price": 39.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 29,
+        "name": "External Hard Drive",
+        "description": "1TB portable external hard drive with USB 3.0 and automatic backup.",
+        "price": 89.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 30,
+        "name": "Smartphone Gimbal",
+        "description": "3-axis smartphone gimbal stabilizer for smooth video recording.",
+        "price": 119.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 31,
+        "name": "Air Purifier",
+        "description": "HEPA air purifier with smart sensors and quiet operation for rooms up to 300 sq ft.",
+        "price": 159.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 32,
+        "name": "Smart Thermostat",
+        "description": "WiFi smart thermostat with learning capabilities and energy saving features.",
+        "price": 199.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 33,
+        "name": "Noise Machine",
+        "description": "White noise machine with 20 soothing sounds and timer function.",
+        "price": 49.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 34,
+        "name": "Robot Vacuum",
+        "description": "Smart robot vacuum with mapping technology and app control.",
+        "price": 299.99,
+        "image_url": "",
+        "featured": true
+    },
+    {
+        "id": 35,
+        "name": "Smart Doorbell",
+        "description": "Video doorbell with two-way audio and motion detection alerts.",
+        "price": 129.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 36,
+        "name": "Essential Oil Diffuser",
+        "description": "Ultrasonic essential oil diffuser with LED lights and timer settings.",
+        "price": 34.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 37,
+        "name": "Smart Light Bulbs",
+        "description": "Set of 4 color-changing smart LED bulbs with voice control.",
+        "price": 59.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 38,
+        "name": "Coffee Maker",
+        "description": "Programmable coffee maker with thermal carafe and auto-shutoff.",
+        "price": 89.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 39,
+        "name": "Electric Kettle",
+        "description": "Stainless steel electric kettle with temperature control and keep-warm function.",
+        "price": 69.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 40,
+        "name": "Yoga Mat",
+        "description": "Premium non-slip yoga mat with carrying strap and exercise guide.",
+        "price": 39.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 41,
+        "name": "Resistance Bands",
+        "description": "Set of 5 resistance bands with door anchor and workout guide.",
+        "price": 24.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 42,
+        "name": "Water Bottle",
+        "description": "Insulated stainless steel water bottle that keeps drinks cold for 24 hours.",
+        "price": 29.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 43,
+        "name": "Bluetooth Scale",
+        "description": "Smart bathroom scale with body composition analysis and app sync.",
+        "price": 79.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 44,
+        "name": "Sleep Mask",
+        "description": "Contoured sleep mask with memory foam and adjustable strap.",
+        "price": 19.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 45,
+        "name": "Desk Organizer",
+        "description": "Bamboo desk organizer with multiple compartments and phone stand.",
+        "price": 34.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 46,
+        "name": "Portable Fan",
+        "description": "Rechargeable portable fan with 3 speeds and LED light.",
+        "price": 25.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 47,
+        "name": "Book Light",
+        "description": "Clip-on LED reading light with adjustable brightness and flexible neck.",
+        "price": 15.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 48,
+        "name": "Bluetooth Tracker",
+        "description": "Small Bluetooth tracker for keys, wallet, and other valuables.",
+        "price": 29.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 49,
+        "name": "Digital Photo Frame",
+        "description": "WiFi digital photo frame with cloud sync and slideshow features.",
+        "price": 99.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 50,
+        "name": "Portable Projector",
+        "description": "Mini portable projector with wireless connectivity and built-in speaker.",
+        "price": 179.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 51,
+        "name": "Smart Mug",
+        "description": "Temperature-controlled smart mug that keeps drinks at perfect temperature.",
+        "price": 149.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 52,
+        "name": "Car Dash Cam",
+        "description": "HD dash cam with night vision and automatic incident recording.",
+        "price": 79.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 53,
+        "name": "Wireless Printer",
+        "description": "All-in-one wireless printer with scanning and copying capabilities.",
+        "price": 129.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 54,
+        "name": "Smart Garden Kit",
+        "description": "Indoor hydroponic garden kit with LED grow lights and app control.",
+        "price": 199.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 55,
+        "name": "Massage Gun",
+        "description": "Percussion massage gun with multiple attachments and speed settings.",
+        "price": 99.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 56,
+        "name": "Smart Mirror",
+        "description": "LED vanity mirror with touch controls and magnification options.",
+        "price": 89.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 57,
+        "name": "Electric Toothbrush",
+        "description": "Sonic electric toothbrush with timer and multiple brushing modes.",
+        "price": 69.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 58,
+        "name": "Humidifier",
+        "description": "Ultrasonic cool mist humidifier with essential oil tray and night light.",
+        "price": 54.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 59,
+        "name": "Smart Lock",
+        "description": "Keyless smart door lock with fingerprint and app access.",
+        "price": 179.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 60,
+        "name": "Wireless Charging Stand",
+        "description": "Adjustable wireless charging stand with fast charging support.",
+        "price": 44.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 61,
+        "name": "Smart Pen",
+        "description": "Digital smart pen that converts handwriting to digital text.",
+        "price": 119.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 62,
+        "name": "VR Headset",
+        "description": "Standalone VR headset with immersive gaming and entertainment.",
+        "price": 299.99,
+        "image_url": "",
+        "featured": true
+    },
+    {
+        "id": 63,
+        "name": "Smart Ring",
+        "description": "Fitness tracking smart ring with sleep monitoring and heart rate.",
+        "price": 249.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 64,
+        "name": "Portable SSD",
+        "description": "500GB portable SSD with USB-C and lightning-fast transfer speeds.",
+        "price": 99.99,
+        "image_url": "",
+        "featured": false
+    },
+    {
+        "id": 65,
+        "name": "Smart Glasses",
+        "description": "Smart glasses with built-in camera and voice assistant integration.",
+        "price": 399.99,
+        "image_url": "",
+        "featured": true
+    }
+]

@@ -1,0 +1,25 @@
+[
+  {
+    "id": "ORD1753467657",
+    "customer_info": {
+      "first_name": "Samar",
+      "last_name": "Riaz",
+      "email": "samarsmash@gmail.com",
+      "address": "asdasd",
+      "city": "sdas",
+      "state": "adas",
+      "zip": "13"
+    },
+    "items": {
+      "1": {
+        "image": "https://via.placeholder.com/300x200?text=Wireless+Headphones",
+        "price": 99.99,
+        "quantity": 1,
+        "title": "Wireless Headphones"
+      }
+    },
+    "total": 99.99,
+    "date": "2025-07-25T18:20:57.737465",
+    "status": "confirmed"
+  }
+]

@@ -1,0 +1,112 @@
+
+{% extends "base.html" %}
+
+{% block title %}Order Confirmation - Online Store{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+        <!-- Success Header -->
+        <div class="text-center mb-5">
+            <div class="mb-4">
+                <i class="fas fa-check-circle fa-5x text-success"></i>
+            </div>
+            <h1 class="fw-bold mb-2">Order Confirmed!</h1>
+            <p class="text-muted fs-5">Thank you for your purchase. Your order has been successfully placed.</p>
+        </div>
+
+        <!-- Order Details Card -->
+        <div class="card border-0 mb-4">
+            <div class="card-body p-4">
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <h5 class="fw-bold mb-3">
+                            <i class="fas fa-receipt me-2 text-primary"></i>Order Details
+                        </h5>
+                        <div class="mb-2">
+                            <span class="text-muted">Order ID:</span>
+                            <span class="fw-bold ms-2">{{ order.id }}</span>
+                        </div>
+                        <div class="mb-2">
+                            <span class="text-muted">Date:</span>
+                            <span class="ms-2">{{ order.date[:19].replace('T', ' ') }}</span>
+                        </div>
+                        <div class="mb-2">
+                            <span class="text-muted">Status:</span>
+                            <span class="badge bg-success ms-2">{{ order.status.title() }}</span>
+                        </div>
+                        <div>
+                            <span class="text-muted">Total:</span>
+                            <span class="fw-bold fs-5 text-primary ms-2">${{ "%.2f"|format(order.total) }}</span>
+                        </div>
+                    </div>
+                    
+                    <div class="col-md-6">
+                        <h5 class="fw-bold mb-3">
+                            <i class="fas fa-map-marker-alt me-2 text-primary"></i>Shipping Address
+                        </h5>
+                        <div class="text-muted">
+                            <div class="fw-medium text-dark">{{ order.customer_info.first_name }} {{ order.customer_info.last_name }}</div>
+                            <div>{{ order.customer_info.address }}</div>
+                            <div>{{ order.customer_info.city }}, {{ order.customer_info.state }} {{ order.customer_info.zip }}</div>
+                            <div class="mt-2">
+                                <i class="fas fa-envelope me-1"></i>{{ order.customer_info.email }}
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Order Items -->
+        <div class="card border-0 mb-4">
+            <div class="card-body p-4">
+                <h5 class="fw-bold mb-4">
+                    <i class="fas fa-box me-2 text-primary"></i>Ordered Items
+                </h5>
+                
+                {% for product_id, item in order.items.items() %}
+                <div class="d-flex align-items-center py-3 {% if not loop.last %}border-bottom{% endif %}">
+                    <div class="flex-shrink-0 me-4">
+                        <img src="{{ item.image }}" alt="{{ item.title }}" 
+                             class="rounded" style="width: 60px; height: 60px; object-fit: cover;">
+                    </div>
+                    <div class="flex-grow-1">
+                        <h6 class="mb-1">{{ item.title }}</h6>
+                        <div class="text-muted small">Quantity: {{ item.quantity }}</div>
+                        <div class="text-muted small">Unit Price: ${{ "%.2f"|format(item.price) }}</div>
+                    </div>
+                    <div class="text-end">
+                        <div class="fw-bold">${{ "%.2f"|format(item.price * item.quantity) }}</div>
+                    </div>
+                </div>
+                {% endfor %}
+                
+                <div class="text-end mt-3 pt-3 border-top">
+                    <div class="fs-5 fw-bold">
+                        Total: <span class="text-primary">${{ "%.2f"|format(order.total) }}</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Next Steps -->
+        <div class="card border-0 bg-light">
+            <div class="card-body p-4 text-center">
+                <h5 class="fw-bold mb-3">What's Next?</h5>
+                <p class="text-muted mb-4">
+                    We'll send you a confirmation email shortly. Your order will be processed and shipped within 1-2 business days.
+                </p>
+                <div class="d-flex justify-content-center gap-3 flex-wrap">
+                    <a href="{{ url_for('products') }}" class="btn btn-primary">
+                        <i class="fas fa-shopping-bag me-2"></i>Continue Shopping
+                    </a>
+                    <button class="btn btn-outline-primary" onclick="window.print()">
+                        <i class="fas fa-print me-2"></i>Print Order
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
